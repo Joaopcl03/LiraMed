@@ -1,6 +1,6 @@
-# LiraMed — Website institucional
+# LiraMed — Desafio Bug Hunt v1
 
-Website institucional responsivo para a LiraMed, distribuidora de produtos hospitalares. O projeto reúne páginas informativas, catálogo de produtos e fluxos de acesso em uma interface web.
+Variante intencionalmente defeituosa para prática de identificação e correção de bugs. Baseada no website institucional da LiraMed; consulte a organização das branches abaixo para acessar a versão principal.
 
 ## Funcionalidades
 
